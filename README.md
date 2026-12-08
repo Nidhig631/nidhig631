@@ -26,11 +26,11 @@ I am a Database Engineer.
  
 ## ✍Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Databricks Genie Agents: Understanding Subagents and How They Work &lpar;Beta Feature&rpar;](https://nidhig631.medium.com/databricks-genie-agents-understanding-subagents-and-how-they-work-beta-feature-05e81bb3f8e9?source=rss-114a44c68324------2)
 - [Databricks Genie Agents Mode: Understanding Flash Mode for Faster Responses](https://nidhig631.medium.com/databricks-genie-agents-mode-understanding-flash-mode-for-faster-responses-fc50e31dcc94?source=rss-114a44c68324------2)
 - [Databricks Organises Jobs and Pipelines in Workspace Folders: A Better Way to Manage Lakeflow Jobs…](https://nidhig631.medium.com/databricks-organises-jobs-and-pipelines-in-workspace-folders-a-better-way-to-manage-lakeflow-jobs-550c974969d3?source=rss-114a44c68324------2)
 - [Introduction: One Platform, Multiple Experiences](https://nidhig631.medium.com/introduction-one-platform-multiple-experiences-80a2bbd14153?source=rss-114a44c68324------2)
 - [Understanding the Databricks Platform: How Everything Is Organised and Who Uses What?](https://nidhig631.medium.com/understanding-the-databricks-platform-how-everything-is-organised-and-who-uses-what-be8441262f31?source=rss-114a44c68324------2)
-- [Databricks Partner Blog Program](https://nidhig631.medium.com/databricks-partner-blog-program-ab4ec394d969?source=rss-114a44c68324------2)
 <!-- BLOG-POST-LIST:END -->
 
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@imantumorang/0"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nidhig631/0" alt="Recent Article 0"> 
